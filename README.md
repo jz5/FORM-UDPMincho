@@ -2,6 +2,8 @@
 
 **モリサワ [BIZ UDP明朝](https://github.com/googlefonts/morisawa-biz-ud-mincho) (Version 1.06) の「1」と「１（全角）」の幅のみを変更し、数字（0〜9）を等幅にしたフォントです（※）。** 
 
+解説と見本: [書体ラボ「数字を等幅にした BIZ UDP明朝 帳票 UDP明朝」](https://fonts.pronama.jp/posts/form-udp-mincho)
+
 「[帳票 UDPゴシック](https://github.com/jz5/FORM-UDPGothic)」を作ったので、明朝も作りました。
 
 「BIZ UDP明朝」のグリフ数 13,932個のうち2個を変更し、残りの約 99.9856% のグリフは全く同じです。
